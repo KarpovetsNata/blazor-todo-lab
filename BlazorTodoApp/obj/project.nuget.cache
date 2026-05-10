@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "IQnVnEyvIY8=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\Користувач\\OneDrive - Phoenix\\Робочий стіл\\LAB_10_BLAZOR\\BlazorTodoApp\\BlazorTodoApp.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Користувач\\.nuget\\packages\\microsoft.aspnetcore.app.internal.assets\\10.0.0\\microsoft.aspnetcore.app.internal.assets.10.0.0.nupkg.sha512"
+  ],
+  "logs": []
+}

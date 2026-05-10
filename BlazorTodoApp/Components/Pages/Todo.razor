@@ -1,0 +1,45 @@
+@page "/todo"
+
+<h3>Список справ</h3>
+
+<input @bind="newTask"
+       placeholder="Нове завдання" />
+
+<button @onclick="AddTask">
+    Додати
+</button>
+
+<ul>
+    @foreach (var task in tasks)
+    {
+        <li>
+            @task
+
+            <button @onclick="() => RemoveTask(task)">
+                ❌
+            </button>
+        </li>
+    }
+</ul>
+
+@code {
+
+    List<string> tasks = new List<string>();
+
+    string newTask = "";
+
+    void AddTask()
+    {
+        if (!string.IsNullOrWhiteSpace(newTask))
+        {
+            tasks.Add(newTask);
+
+            newTask = "";
+        }
+    }
+
+    void RemoveTask(string task)
+    {
+        tasks.Remove(task);
+    }
+}
